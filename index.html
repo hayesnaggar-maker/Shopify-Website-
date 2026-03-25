@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ridgeline Supply Co.</title>
+    <meta
+      name="description"
+      content="Modern outdoor clothing and trail equipment inspired by alpine mornings, evergreen forests, and durable design."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="brand" href="#home" aria-label="Ridgeline Supply Co. home">
+          <span class="brand-mark">RS</span>
+          <span class="brand-text">
+            <strong>Ridgeline</strong>
+            <span>Supply Co.</span>
+          </span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="siteNav"
+        >
+          Menu
+        </button>
+
+        <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
+          <a href="#shop">Shop</a>
+          <a href="#collections">Collections</a>
+          <a href="#story">Story</a>
+          <a href="#journal">Journal</a>
+        </nav>
+
+        <div class="topbar-actions">
+          <a href="#search">Search</a>
+          <a href="#cart">Cart (2)</a>
+        </div>
+      </header>
+
+      <main id="home">
+        <section class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow">Nature-led technical essentials</p>
+            <h1>Outdoor clothing and gear built for long miles and cold starts.</h1>
+            <p class="hero-text">
+              Premium merino socks, weather-ready pants, trail shirts, and camp
+              equipment designed with a cleaner silhouette and mountain-first
+              utility.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#shop">Shop New Arrivals</a>
+              <a class="button button-secondary" href="#story">Our Materials</a>
+            </div>
+            <ul class="hero-points" aria-label="Store highlights">
+              <li>Recycled shell fabrics</li>
+              <li>Free shipping over $80</li>
+              <li>Field tested in the Cascades</li>
+            </ul>
+          </div>
+
+          <div class="hero-visual" aria-hidden="true">
+            <div class="hero-card hero-card-main">
+              <span class="tag">Spring Layering Guide</span>
+              <h2>Trail-ready sets for shifting weather.</h2>
+            </div>
+            <div class="hero-card hero-card-accent">
+              <span>New</span>
+              <strong>Stormline Pack</strong>
+              <p>48L haul bag with modular gear loops.</p>
+            </div>
+            <div class="hero-terrain"></div>
+          </div>
+        </section>
+
+        <section class="feature-strip" aria-label="Featured metrics">
+          <article>
+            <strong>87%</strong>
+            <span>of this season made with recycled or renewable fibers</span>
+          </article>
+          <article>
+            <strong>4.9/5</strong>
+            <span>average rating across core layers and trail accessories</span>
+          </article>
+          <article>
+            <strong>36 hrs</strong>
+            <span>average ship time from our western warehouse</span>
+          </article>
+        </section>
+
+        <section class="collections" id="collections">
+          <div class="section-heading">
+            <p class="eyebrow">Shop by category</p>
+            <h2>Built around the essentials people actually pack.</h2>
+          </div>
+
+          <div class="collection-grid">
+            <article class="collection-card moss">
+              <p>Socks</p>
+              <h3>Merino trail socks with reinforced heel and toe zones.</h3>
+              <a href="#shop">Explore Socks</a>
+            </article>
+            <article class="collection-card stone">
+              <p>Pants</p>
+              <h3>Stretch ripstop hiking pants for wet brush and steep grades.</h3>
+              <a href="#shop">Explore Pants</a>
+            </article>
+            <article class="collection-card clay">
+              <p>Shirts</p>
+              <h3>Breathable overshirts and base layers for variable conditions.</h3>
+              <a href="#shop">Explore Shirts</a>
+            </article>
+            <article class="collection-card night">
+              <p>Equipment</p>
+              <h3>Compact packs, camp tools, and hardwear for weekend missions.</h3>
+              <a href="#shop">Explore Equipment</a>
+            </article>
+          </div>
+        </section>
+
+        <section class="shop-section" id="shop">
+          <div class="section-heading shop-heading">
+            <div>
+              <p class="eyebrow">Featured products</p>
+              <h2>Modern outdoor staples with a clean storefront feel.</h2>
+            </div>
+
+            <div class="filters" role="tablist" aria-label="Product filters">
+              <button class="filter-chip is-active" type="button" data-filter="all">
+                All
+              </button>
+              <button class="filter-chip" type="button" data-filter="socks">
+                Socks
+              </button>
+              <button class="filter-chip" type="button" data-filter="pants">
+                Pants
+              </button>
+              <button class="filter-chip" type="button" data-filter="shirts">
+                Shirts
+              </button>
+              <button class="filter-chip" type="button" data-filter="equipment">
+                Equipment
+              </button>
+            </div>
+          </div>
+
+          <div class="product-grid">
+            <article class="product-card" data-category="socks">
+              <div class="product-art art-socks"></div>
+              <p class="product-category">Socks</p>
+              <h3>Granite Merino Crew</h3>
+              <p class="product-copy">Temperature-regulating hiking socks with compression arch support.</p>
+              <div class="product-meta">
+                <strong>$24</strong>
+                <button type="button">Add to cart</button>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="pants">
+              <div class="product-art art-pants"></div>
+              <p class="product-category">Pants</p>
+              <h3>Timberline Utility Pant</h3>
+              <p class="product-copy">Water-resistant stretch pant with articulated knees and zip pockets.</p>
+              <div class="product-meta">
+                <strong>$118</strong>
+                <button type="button">Add to cart</button>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="shirts">
+              <div class="product-art art-shirt"></div>
+              <p class="product-category">Shirts</p>
+              <h3>Summit Camp Shirt</h3>
+              <p class="product-copy">Quick-dry overshirt cut for layering over thermal or tee systems.</p>
+              <div class="product-meta">
+                <strong>$76</strong>
+                <button type="button">Add to cart</button>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="equipment">
+              <div class="product-art art-pack"></div>
+              <p class="product-category">Equipment</p>
+              <h3>Stormline Traverse Pack</h3>
+              <p class="product-copy">48L alpine pack with hydration routing and removable summit lid.</p>
+              <div class="product-meta">
+                <strong>$164</strong>
+                <button type="button">Add to cart</button>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="socks">
+              <div class="product-art art-socks-alt"></div>
+              <p class="product-category">Socks</p>
+              <h3>Creekbed Quarter Sock</h3>
+              <p class="product-copy">Low-bulk daily trail sock knitted for warm-weather movement.</p>
+              <div class="product-meta">
+                <strong>$18</strong>
+                <button type="button">Add to cart</button>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="equipment">
+              <div class="product-art art-lantern"></div>
+              <p class="product-category">Equipment</p>
+              <h3>Ember Camp Lantern</h3>
+              <p class="product-copy">Rechargeable lantern with amber light mode and clip-on hanging loop.</p>
+              <div class="product-meta">
+                <strong>$42</strong>
+                <button type="button">Add to cart</button>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="story-section" id="story">
+          <div class="story-panel">
+            <p class="eyebrow">Brand story</p>
+            <h2>A modern outdoor brand with a quieter palette and harder-wearing details.</h2>
+            <p>
+              Ridgeline Supply Co. is designed like a premium Shopify apparel store:
+              editorial layouts, strong merchandising, and crisp product hierarchy.
+              The difference is the point of view. Every section is pulled toward
+              cedar greens, shale neutrals, and expedition-grade utility.
+            </p>
+            <a class="text-link" href="#journal">Read the field journal</a>
+          </div>
+
+          <div class="material-panel">
+            <article>
+              <span>01</span>
+              <h3>Natural fibers first</h3>
+              <p>Merino, organic cotton, and recycled nylons chosen for comfort and recovery.</p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>Layering systems</h3>
+              <p>Products are merchandised as complete kits instead of disconnected SKUs.</p>
+            </article>
+            <article>
+              <span>03</span>
+              <h3>Field utility</h3>
+              <p>Every item highlights a reason to exist: warmth, storage, weather protection, or carry.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="journal-section" id="journal">
+          <div class="section-heading">
+            <p class="eyebrow">Journal</p>
+            <h2>Editorial content that makes the store feel alive.</h2>
+          </div>
+
+          <div class="journal-grid">
+            <article>
+              <p>Guide</p>
+              <h3>How to build a three-layer kit for wet spring hikes.</h3>
+            </article>
+            <article>
+              <p>Materials</p>
+              <h3>Why merino socks still outperform synthetics on multi-day trips.</h3>
+            </article>
+            <article>
+              <p>Packing</p>
+              <h3>Six pieces of compact equipment worth carrying every weekend.</h3>
+            </article>
+          </div>
+        </section>
+
+        <section class="newsletter">
+          <div>
+            <p class="eyebrow">Keep in touch</p>
+            <h2>Get product drops, field notes, and seasonal kit edits.</h2>
+          </div>
+          <form class="newsletter-form">
+            <label class="sr-only" for="email">Email address</label>
+            <input id="email" type="email" placeholder="Email address" />
+            <button type="submit">Join the list</button>
+          </form>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
